@@ -1,0 +1,83 @@
+.contact {
+  background: #F8FAFC;
+  padding: 80px;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-heading {
+  font-size: 32px;
+  font-weight: 600;
+  color: #1E293B;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.info-box {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.info-box h4 {
+  font-size: 16px;
+  color: #1E293B;
+  margin: 0 0 8px 0;
+}
+
+.info-box p {
+  font-size: 15px;
+  color: #64748B;
+  margin: 0;
+}
+
+.contact-form {
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #FDB913;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #FDB913;
+  color: #FFFFFF;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #E5A700;
+}
